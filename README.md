@@ -14,14 +14,6 @@ Avenger Desktop is a Windows 11-style Linux desktop for gamers and power users o
 
 ![Avenger Desktop with the Avenger wallpaper and taskbar](images/desktop.gif)
 
-## Built in house: compositor, login screen and lock screen
-
-All built in house.
-
-- **Avenger compositor** (`avenger-comp`) – draws the desktop and manages your windows, monitors and full-screen games
-- **Avenger login screen** – clock, account picture and password, with sign-in options, Wi-Fi, accessibility and power buttons. Change its colours and background in Settings
-- **Avenger lock screen** – locks the whole session until the right password is typed
-
 ## The taskbar
 
 ![The floating taskbar with its cyan icons and edge](images/taskbar.png)
@@ -75,6 +67,7 @@ Search, pinned apps you can drag into any order, all apps, lock and power button
 - **Power and battery** – power profiles, sleep blocking, charge limit
 - **Adjustable mouse pointer** size and colour
 - **Voice typing**
+- **Login screen** and **lock screen**
 - **First-boot setup**, then a Welcome app with a *What's new* page
 - **Boot time notification** at sign-in
 - **HDR** (experimental)
