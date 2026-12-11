@@ -8,17 +8,17 @@
 > Avenger Desktop is still being built. There is **no release yet**. Some features are unfinished or untested, things change daily, and you should not rely on it on a machine you care about.
 > Current version: **0.1.0 (development build, pre-launch)**.
 
-Avenger Desktop is a Windows 11-style Linux desktop for gamers and power users on **Arch Linux and CachyOS**, with **our own Wayland compositor, login screen and lock screen**, a floating taskbar, animated wallpapers and a full set of built-in apps. X11 apps run through XWayland. The interface is Qt Quick (QML) with a C++26 back end.
+Avenger Desktop is a Windows 11-style Linux desktop for gamers and power users on **Arch Linux and CachyOS**, with **our own Wayland compositor, login screen and lock screen, all built in house**, a floating taskbar, animated wallpapers and a full set of built-in apps. X11 apps run through XWayland. The interface is Qt Quick (QML) with a C++26 back end.
 
 ![Avenger Desktop with the Avenger wallpaper and taskbar](images/desktop.gif)
 
-## Our own compositor, login screen and lock screen
+## Built in house: compositor, login screen and lock screen
 
-These are not borrowed from another desktop. We built all three.
+These are not borrowed from another desktop. We built all three in house.
 
 - **Avenger compositor** (`avenger-comp`) – draws the desktop and manages your windows, monitors and full-screen games
 - **Avenger login screen** – clock, account picture and password, with sign-in options, Wi-Fi, accessibility and power buttons. Change its colours and background in Settings
-- **Avenger lock screen** – locks the whole session until the right password is typed, and stays locked even if it crashes
+- **Avenger lock screen** – locks the whole session until the right password is typed
 
 ## The taskbar
 
