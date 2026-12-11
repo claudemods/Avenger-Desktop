@@ -1,4 +1,8 @@
+<p align="center"><img src="images/avenger-logo.gif" alt="Avenger" width="468"></p>
+
 # Avenger Desktop
+
+## 🌐 Website: [claudemods.co.uk](https://claudemods.co.uk)
 
 > ## 🚧 Work in progress — not released
 > Avenger Desktop is still being built. There is **no release yet**. Some features are unfinished or untested, things change daily, and you should not rely on it on a machine you care about.
@@ -6,7 +10,7 @@
 
 Avenger Desktop is a Windows 11-style Linux desktop for gamers and power users on **Arch Linux and CachyOS**, with its own Wayland compositor, a floating taskbar, animated wallpapers and a full set of built-in apps. X11 apps run through XWayland, and it also works on Hyprland. The interface is Qt Quick (QML) with a C++26 back end.
 
-![Avenger Desktop with the Avenger wallpaper and taskbar](images/desktop.png)
+![Avenger Desktop with the Avenger wallpaper and taskbar](images/desktop.gif)
 
 ## The taskbar
 
