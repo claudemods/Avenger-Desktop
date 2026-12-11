@@ -4,7 +4,7 @@
 
 ## 🌐 Website: [claudemods.co.uk](https://claudemods.co.uk)
 
-**All apps, the compositor, the login screen and the lock screen are built in house.**
+**The taskbar, all apps, the compositor, the login screen and the lock screen are built in house.**
 
 > ## 🚧 Work in progress — not released
 > Avenger Desktop is still being built. There is **no release yet**. Some features are unfinished or untested, things change daily, and you should not rely on it on a machine you care about.
