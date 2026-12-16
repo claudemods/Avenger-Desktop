@@ -21,7 +21,7 @@ Avenger is a complete desktop, not a theme. It replaces the pieces you normally 
 | Part | Program | What it does |
 |---|---|---|
 | Kernel | `avenger-linux` | Its own kernel build, written entirely in C++26 with contracts and built with PGO and LTO profiles. The boot menu starts it as **Avenger Linux** ([details](#the-avenger-kernel-avenger-linux)). |
-| Compositor | `avenger-comp` | Its own Wayland compositor written in C++26 (no wlroots): DRM/KMS, layer-shell, XWayland for X11 apps, screen capture, idle and lock protocols. Hyprland also still works. |
+| Compositor | `avenger-comp` | Its own Wayland compositor written in C++26 (no wlroots): DRM/KMS, layer-shell, XWayland for X11 apps, screen capture, idle and lock protocols.|
 | Shell | `avenger-desktop-suite` | The taskbar, Start menu, Overview, pop-ups, notifications and desktop, in Qt Quick (QML) with a C++ back end. |
 | Apps | the same binary | Every app is an entry point inside that one executable (`avenger-files`, `avenger-settings` and so on are links to it): one set of libraries, one resource bundle. |
 | Login | `avenger-login` | Its own greeter and login daemon. **No SDDM or other display manager.** |
