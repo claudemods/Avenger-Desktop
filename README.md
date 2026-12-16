@@ -7,7 +7,7 @@
 **A Windows 11-style Linux desktop for gamers and power users on Arch Linux, CachyOS and Fedora. The compositor, taskbar, login screen, lock screen and every app are built in house.**
 
 > ## 🚧 Work in progress, not released
-> There is **no release yet**. Things change daily, some features are unfinished, and parts have only been tried in a headless test window, not on every kind of hardware. Do not rely on it on a machine you care about. Current version: **0.1.0 (development build)**.
+> There is **no release yet**. Things change daily, some features are unfinished, Current version: **0.1.0 (development build)**.
 
 ![Avenger Desktop with the Avenger wallpaper and taskbar](images/desktop.png)
 
@@ -219,7 +219,6 @@ The animated **Avenger** wallpaper and collection, CachyOS wallpapers (with `cac
 | Chat | IRC client |
 | Remote and VNC | VNC viewer and SSH |
 | Link | Connect an Android phone |
-| Tube | Search, play and download online video and music |
 | DNS and Firewall | Encrypted DNS (16 providers, benchmark) and firewall rules |
 
 ### Media and creativity
