@@ -51,7 +51,7 @@ sudo systemctl restart avenger-login
 
 Runtime dependencies include `qt6-base qt6-declarative qt6-svg qt6-webengine layer-shell-qt qt6-multimedia ffmpeg fish libvterm libssh2 wireplumber pipewire pipewire-pulse pacman-contrib polkit networkmanager brightnessctl whisper-cpp wl-clipboard`, plus `incus qemu-base edk2-ovmf` for Machines, and `limine` and `efibootmgr` for the Avenger boot menu. The package installs the services (`avenger-bootd`, the update service and its polkit rule) and replaces the old `claude-*` package names. Log out and in after installing.
 
-Optional: `chromium-widevine` (Spotify in Avenger Music), `swtpm` (TPM for virtual machines), `proton-cachyos` (found by Avenger Emulator), `hyprsunset` (Night Light on Hyprland).
+Optional: `chromium-widevine` (Spotify in Avenger Music), `swtpm` (TPM for virtual machines), `proton-cachyos` (found by Avenger Emulator),
 
 ## Keyboard shortcuts
 
@@ -271,15 +271,6 @@ The animated **Avenger** wallpaper and collection, CachyOS wallpapers (with `cac
 | Effects chain | `~/.config/pipewire/filter-chain.conf.d/avenger-effects.conf` |
 | Installed data | `/usr/share/avenger-desktop/` |
 
-## Troubleshooting
-
-- **Apps do not open, or several taskbars appear:** caused by an old name-matching bug, fixed in the current source. Update the package and log in again.
-- **A device called "Claude Effects" shows up:** left over from the old name. The Sound Studio now removes it, or delete `~/.config/pipewire/filter-chain.conf.d/claude-effects.conf` and restart `filter-chain`.
-- **No sound after turning effects on:** choose your speakers in the Volume pop-up, or turn Power off in the Sound Studio.
-- **Voice typing does nothing:** run `avenger-ctl toggle voice` in a terminal, make sure `whisper-cpp` is installed and a model is downloaded.
-- **Updates ask for a password:** reinstall the package so the update service and its polkit rule are installed.
-- **"Boot not recorded":** `sudo systemctl enable --now avenger-bootd`.
-
 ## Building from source
 
 For developers. Needs Arch, CachyOS or Fedora 44+, Qt 6.8 or newer and GCC 16 (GCC 14 and 15 still build it).
@@ -305,7 +296,7 @@ A browser version of the desktop, with nothing to install, is at [claudemods.co.
 
 ## Status
 
-Built and checked so far: the build, headless screenshots of the shell and apps, and the logic of the update, boot and sound features. **Not yet checked on real hardware:** the Sound Studio chain on live audio, the update service end to end, multi-monitor layouts and HDR.
+currently being updated here and the will be released some time next year
 
 ## Get involved
 
